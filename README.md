@@ -20,3 +20,4 @@ Standard Java libraries such as java.util are used for data storage, processing,
 
 OUTPUT 
 
+![Image](https://github.com/user-attachments/assets/786814f1-42a8-4764-a2da-78bc9d1271ec)
